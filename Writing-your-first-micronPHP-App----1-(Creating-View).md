@@ -14,7 +14,8 @@ And make sure that the form method is POST.
 
 For the form action, you need to use the controller name. In this case `login`. But I won't suggest using the controller name directly, as it may cause conflict while dealing with inner level pages.
 
-You can use the `route()` function for this purpose. So here, the code will be - 
+You can use the `route()` function for this purpose. So here, the code will be
+
 `<form method="post" action="<?php echo route('login')?>">`
 
 Done. You created your login view. Just browse to localhost/projectFolder/login to see the login form that you've created. 
