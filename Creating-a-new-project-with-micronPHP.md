@@ -6,7 +6,7 @@ Just clone this repo or download the zip file and extract to a new folder. This 
 
 * app
   * controllers  (Write your controllers here. ie, backend code where you handle all the logic.)
-  *views (This is where you should write HTML Code. Make sure that the extension is .php)
+  * views (This is where you should write HTML Code. Make sure that the extension is .php)
 * includes
   * db.php (Database configuration)
   * functions.php (System functions)
